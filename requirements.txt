@@ -1,0 +1,7 @@
+# PyTorch and Torchvision already installed with CUDA support
+Pillow
+numpy
+fastapi
+uvicorn
+python-multipart
+mysql-connector-python

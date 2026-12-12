@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+torch_cache/
+models/*.pth
+uploads/*
+!uploads/.gitkeep
+data/raw/*
+data/processed/*
+.env
